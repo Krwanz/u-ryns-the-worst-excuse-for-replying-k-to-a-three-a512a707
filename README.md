@@ -8,7 +8,7 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-ryns-the-worst-excuse-
 
 ## The entry
 
-> I read all three paragraphs twice, then my thumb went on strike — it had one letter left in its contract and spent it on k.
+> I read all three paragraphs twice, rehearsed a beautiful four-paragraph answer in the shower, then my thumb panicked and filed the only receipt it could afford: k.
 
 ## How to run
 
